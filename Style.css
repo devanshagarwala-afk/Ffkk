@@ -1,0 +1,117 @@
+/* Styling Constants */
+:root {
+    --red: #e63946;
+    --blue: #457b9d;
+    --gold: #f4a261;
+    --black: #1a1a1a;
+    --bg: #ffffff;
+    --border: #eeeeee;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--black);
+    line-height: 1.6;
+}
+
+/* Replit Banner Styling */
+.dev-banner {
+    background: #11438e;
+    color: white;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.status-check { background: white; color: #11438e; border-radius: 50%; padding: 0 6px; font-weight: bold; margin-right: 8px; }
+
+/* Navigation - Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 5%;
+    border-bottom: 1px solid var(--border);
+}
+
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; }
+.logo-sq { width: 22px; height: 22px; background: var(--red); border-radius: 3px; }
+.nav-links { display: flex; list-style: none; gap: 35px; }
+.nav-links a { text-decoration: none; color: #666; font-size: 14px; font-weight: 500; transition: 0.3s; }
+.nav-links a:hover { color: var(--red); }
+
+/* Main Grid Layout */
+.layout-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    max-width: 1200px;
+    margin: 50px auto;
+    gap: 50px;
+    padding: 0 20px;
+}
+
+/* Sidebar Section */
+.sidebar { grid-column: span 3; }
+.label { font-size: 10px; letter-spacing: 2px; color: #aaa; font-weight: bold; }
+.sidebar h2 { margin: 15px 0 25px; font-size: 1.8rem; }
+.side-links { list-style: none; }
+.side-links li { margin-bottom: 12px; }
+.side-links a { text-decoration: none; color: #555; font-size: 15px; }
+.sidebar-note { background: #f8f9fa; padding: 25px; border: 1px dashed #ddd; margin-top: 40px; font-size: 13px; color: #666; }
+
+/* Main Content Area */
+.content-area { grid-column: span 9; }
+
+/* Mondrian Abstract Component - CSS Grid Art */
+.mondrian-wrapper { background: #f0f0f0; padding: 40px; border: 1px solid var(--border); margin-bottom: 50px; }
+.mondrian-box {
+    width: 100%;
+    height: 400px;
+    background: white;
+    border: 2px solid #000;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: repeat(10, 1fr);
+    position: relative;
+}
+
+.mondrian-box > div { border: 1px solid #000; }
+.rect.red { grid-area: 2 / 2 / 6 / 6; background: var(--red); }
+.circle.blue { grid-area: 4 / 5 / 7 / 8; background: var(--blue); border-radius: 50%; z-index: 2; border: 2px solid #000; }
+.rect.yellow { grid-area: 3 / 8 / 9 / 9; background: var(--gold); }
+.rect.blue-sq { grid-area: 7 / 3 / 9 / 5; background: var(--blue); }
+
+/* Hero Typography */
+.hero h1 { font-size: 4.5rem; line-height: 0.95; letter-spacing: -3px; margin: 25px 0; font-weight: 900; }
+.hero-tag { color: var(--red); font-weight: 800; font-size: 12px; }
+.badge { background: #eee; color: #777; padding: 3px 8px; font-size: 10px; margin-left: 10px; border-radius: 2px; }
+.hero p { font-size: 1.3rem; color: #666; max-width: 520px; margin-bottom: 35px; }
+.button-group { display: flex; gap: 15px; }
+.btn-primary { background: var(--black); color: white; border: none; padding: 14px 28px; font-weight: bold; cursor: pointer; }
+.btn-secondary { background: white; border: 1px solid #ccc; padding: 14px 28px; font-weight: bold; cursor: pointer; }
+
+/* Layout Primitives (Cards) */
+.header-split { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 12px; margin: 60px 0 30px; }
+.meta-tag { font-size: 11px; font-weight: bold; color: #999; }
+.card-layout { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.card { border: 1px solid #eee; padding: 35px; background: white; }
+.card .icon { font-size: 28px; margin-bottom: 20px; }
+
+/* Footer */
+footer { border-top: 1px solid #eee; padding: 80px 0; margin-top: 100px; text-align: center; }
+.external-links { display: flex; justify-content: center; gap: 50px; margin: 40px 0; }
+.external-links a { text-decoration: none; color: var(--black); font-weight: 700; font-size: 1.1rem; }
+.line-sep { border: 0; border-top: 1px solid #eee; margin-bottom: 30px; width: 80%; margin-left: 10%; }
+.rights { color: #aaa; font-size: 11px; letter-spacing: 2px; font-weight: bold; }
+
+/* Mobile Viewport Adjustment */
+@media (max-width: 1000px) {
+    .layout-grid { grid-template-columns: 1fr; gap: 30px; }
+    .sidebar, .content-area { grid-column: span 1; }
+    .card-layout { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 3rem; }
+}
