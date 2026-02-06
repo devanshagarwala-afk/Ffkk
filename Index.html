@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Mastery | Layout System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dev-banner">
+        <div class="banner-content">
+            <span class="status-check">✓</span>
+            <span class="url">2zyvflu5kmp61.kirk.replit.dev</span>
+        </div>
+        <div class="menu-dots">⋮</div>
+    </div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-sq"></div>
+                <span>CSSMastery</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#structure">Structure</a></li>
+                <li><a href="#primitives">Primitives</a></li>
+                <li><a href="#responsive">Responsive</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="layout-grid">
+        <aside class="sidebar" id="structure">
+            <div class="label">❒ SIDEBAR MODULE</div>
+            <h2>Structure</h2>
+            <ul class="side-links">
+                <li><a href="#">Layout Principles</a></li>
+                <li><a href="#">Responsive Design</a></li>
+                <li><a href="#">Component Architecture</a></li>
+                <li><a href="#">Design Tokens</a></li>
+            </ul>
+            <div class="sidebar-note">
+                <p><strong>Note:</strong> This sidebar is positioned using <code>grid-column</code> span properties. It takes up 3 of 12 columns on desktop screens.</p>
+            </div>
+        </aside>
+
+        <section class="content-area">
+            
+            <div class="mondrian-wrapper">
+                <div class="mondrian-box">
+                    <div class="rect red"></div>
+                    <div class="circle blue"></div>
+                    <div class="rect yellow"></div>
+                    <div class="rect blue-sq"></div>
+                    <div class="line horizontal"></div>
+                    <div class="line vertical"></div>
+                </div>
+            </div>
+
+            <div class="hero">
+                <span class="hero-tag">SWISS STYLE SYSTEM <span class="badge">HERO COMPONENT</span></span>
+                <h1>Form Follows<br>Function</h1>
+                <p>A demonstration of modern CSS layout techniques combining the precision of Grid with the flexibility of Flexbox.</p>
+                <div class="button-group">
+                    <button class="btn-primary">Explore Grid</button>
+                    <button class="btn-secondary">View Source</button>
+                </div>
+            </div>
+
+            <div class="primitives" id="primitives">
+                <div class="header-split">
+                    <h2>Layout Primitives</h2>
+                    <span class="meta-tag">CSS GRID: GAP-6</span>
+                </div>
+                <div class="card-layout">
+                    <div class="card">
+                        <div class="icon red">❒</div>
+                        <h3>Box Model</h3>
+                        <p>Margin, border, padding, and content area defining the space.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon blue">≡</div>
+                        <h3>Flexbox</h3>
+                        <p>One-dimensional layout method for laying out items in rows or columns.</p>
+                    </div>
+                    <div class="card">
+                        <div class="icon gold">▦</div>
+                        <h3>CSS Grid</h3>
+                        <p>Two-dimensional layout system for rows and columns simultaneously.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="responsive">
+        <div class="footer-inner">
+            <h3>CSS Layout System</h3>
+            <p>Built for educational purposes.</p>
+            <div class="external-links">
+                <a href="https://github.com" target="_blank">Github</a>
+                <a href="https://twitter.com" target="_blank">Twitter</a>
+                <a href="https://dribbble.com" target="_blank">Dribbble</a>
+            </div>
+            <hr class="line-sep">
+            <p class="rights">© 2024 DESIGN ENGINEER. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
